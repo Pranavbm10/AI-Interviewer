@@ -1,0 +1,17 @@
+# Ignore System Files
+.DS_Store
+Thumbs.db
+
+# Ignore Python Junk
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Ignore Node Junk
+frontend/node_modules/
+frontend/.next/
+
+# 🛑 IGNORE SECRETS (Most Important)
+.env
+.env.local
+*.env
